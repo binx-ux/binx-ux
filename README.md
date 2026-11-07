@@ -52,12 +52,7 @@
 ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### projects
-
-- **[SpotBuddy](https://github.com/binx-ux/curly-sniffle)** — Spotify lyrics on Discord profiles (Vencord). drops Sep 25.
-- **[Music Engine](https://github.com/binx-ux/Music-engine-)** — Windows mixer for mic, music, and soundboard into a virtual cable.
-
-### hit me up
+### NO
 
 Discord: **kynvyr**
 
