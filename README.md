@@ -32,7 +32,7 @@ local kyn = {
 > want a full UI or just a concept? any codebase. **$5 – $15**.
 > dm me on discord: **kynvyr**
 
-### 🛠️ stack
+###  stack
 
 <p>
 <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=A78BFA" alt="Figma">
@@ -48,7 +48,7 @@ local kyn = {
 <img src="https://img.shields.io/badge/Fly.io-000000?style=for-the-badge&logo=flydotio&logoColor=A78BFA" alt="Fly.io">
 </p>
 
-### 🤖 ai workflow
+###  ai workflow
 
 <p>
 <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
