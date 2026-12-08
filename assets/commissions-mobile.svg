@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" width="400" height="228" role="img" aria-labelledby="t d">
+  <title id="t">Commissions open, $5 to $15</title>
+  <desc id="d">Want a full UI or just a concept? Any codebase. DM kynvyr on Discord.</desc>
+  <!-- phone layout of commissions.svg. Change wording in both files. -->
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+  </style>
+  <defs>
+    <pattern id="grid" x="4" y="4" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#fff" fill-opacity=".045"/></pattern>
+  </defs>
+  <rect width="400" height="228" rx="18" fill="#050505"/>
+  <rect width="400" height="228" rx="18" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="399" height="227" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+
+  <circle cx="30" cy="42" r="5" fill="#4ade80"/>
+  <text x="46" y="50" font-size="22" font-weight="700" fill="#f2f2f4">Commissions open</text>
+  <text x="24" y="80" font-size="15" fill="#8b8b95">want a full UI or just a concept? any codebase.</text>
+  <path transform="translate(24 106)" shape-rendering="crispEdges" fill="#f2f2f4" d="M12 0h4v4h-4zM4 4h24v4h-24zM0 8h8v4h-8zM12 8h4v4h-4zM4 12h20v4h-20zM12 16h4v4h-4zM20 16h8v4h-8zM0 20h24v4h-24zM12 24h4v4h-4zM32 0h24v4h-24zM32 4h8v4h-8zM32 8h24v4h-24zM52 12h8v4h-8zM52 16h8v4h-8zM32 20h8v4h-8zM52 20h8v4h-8zM36 24h20v4h-20zM84 12h20v4h-20zM140 0h4v4h-4zM132 4h24v4h-24zM128 8h8v4h-8zM140 8h4v4h-4zM132 12h20v4h-20zM140 16h4v4h-4zM148 16h8v4h-8zM128 20h24v4h-24zM140 24h4v4h-4zM168 0h8v4h-8zM164 4h12v4h-12zM168 8h8v4h-8zM168 12h8v4h-8zM168 16h8v4h-8zM168 20h8v4h-8zM160 24h24v4h-24zM192 0h24v4h-24zM192 4h8v4h-8zM192 8h24v4h-24zM212 12h8v4h-8zM212 16h8v4h-8zM192 20h8v4h-8zM212 20h8v4h-8zM196 24h20v4h-20z"/>
+  <rect x="24" y="158" width="352" height="46" rx="12" fill="#a78bfa"/>
+  <text x="200" y="187" text-anchor="middle" font-size="16" font-weight="600" fill="#0d0d0d">DM kynvyr on Discord</text>
+</svg>

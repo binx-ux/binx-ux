@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://0x20.pages.dev"><img src="assets/menu.svg" width="100%" alt="0X20 (kynvyr), UI designer and Lua / Luau dev. Designs menus, HUDs, dashboards and in-game overlays. Lua and Luau advanced, C++ and C beginner, also HTML/CSS, JavaScript, TypeScript and Python. Commissions open."></a>
+<a href="https://0x20.pages.dev"><picture><source media="(max-width: 600px)" srcset="assets/menu-mobile.svg"><img src="assets/menu.svg" width="100%" alt="0X20 (kynvyr), UI designer and Lua / Luau dev. Designs menus, HUDs, dashboards and in-game overlays. Lua and Luau advanced, C++ and C beginner, also HTML/CSS, JavaScript, TypeScript and Python. Commissions open."></picture></a>
 
 <p>
 <a href="https://0x20.pages.dev/ui/xeno.html"><img src="assets/xeno.png" width="65.9%" alt="Xeno UI concept: a dashboard with sidebar, version stats, changelog and script hub"></a>
@@ -15,7 +15,7 @@
 
 <div align="center">
 
-<a href="https://discord.com/users/839321627938390047"><img src="assets/commissions.svg" width="100%" alt="Commissions open, $5 to $15. Want a full UI or just a concept? Any codebase. DM kynvyr on Discord."></a>
+<a href="https://discord.com/users/839321627938390047"><picture><source media="(max-width: 600px)" srcset="assets/commissions-mobile.svg"><img src="assets/commissions.svg" width="100%" alt="Commissions open, $5 to $15. Want a full UI or just a concept? Any codebase. DM kynvyr on Discord."></picture></a>
 
 <p>
 <a href="https://0x20.pages.dev"><img src="assets/link-portfolio.svg" width="132" alt="Portfolio"></a>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 966" width="400" height="966" role="img" aria-labelledby="t d">
+  <title id="t">0X20 (kynvyr), UI designer</title>
+  <desc id="d">A profile laid out as an in-game menu. Designs menus, HUDs, dashboards and in-game overlays. Lua and Luau advanced, C++ and C beginner, also HTML/CSS, JavaScript, TypeScript and Python. Tools: Figma, Cursor, Claude, OpenCode, Fly.io. Commissions open, Discord kynvyr.</desc>
+  <!-- phone layout of menu.svg: same content in one column. Change wording in both files. -->
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:15px;fill:#d4d4da}
+    .hi{fill:#f2f2f4}.mu{fill:#8b8b95}
+    .hair{stroke:#fff;stroke-opacity:.08}
+    .card{fill:#101013;stroke:#fff;stroke-opacity:.08}
+    .sel{fill:#0b0b0d;stroke:#fff;stroke-opacity:.1}
+    .ico{fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .box{fill:#a78bfa;animation:on .25s ease-out both;animation-delay:calc(.55s + var(--i)*.11s)}
+    .tick{fill:none;stroke:#0d0d0d;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:15;animation:draw .25s ease-out both;animation-delay:calc(.62s + var(--i)*.11s)}
+    .track{fill:#19191e}
+    .fill{fill:#a78bfa;fill-opacity:.45;transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.8s + var(--i)*.1s)}
+    .knob{fill:#ede9fe;animation:slide .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.8s + var(--i)*.1s)}
+    .ring{fill:#4ade80;opacity:0;transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out 1.6s infinite}
+    @keyframes on{from{fill:#19191e}}
+    @keyframes draw{from{stroke-dashoffset:15}}
+    @keyframes grow{from{transform:scaleX(0)}}
+    @keyframes slide{from{transform:translateX(var(--d))}}
+    @keyframes ping{from{opacity:.55;transform:scale(1)}to{opacity:0;transform:scale(2.8)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <path id="w" d="M24 0h36v12h-36zM12 12h12v12h-12zM48 12h24v12h-24zM0 24h24v12h-24zM60 24h24v12h-24zM0 36h24v12h-24zM60 36h24v12h-24zM0 48h24v12h-24zM60 48h24v12h-24zM12 60h24v12h-24zM60 60h12v12h-12zM24 72h36v12h-36zM108 0h24v12h-24zM168 0h24v12h-24zM108 12h36v12h-36zM156 12h36v12h-36zM120 24h60v12h-60zM132 36h36v12h-36zM120 48h60v12h-60zM108 60h36v12h-36zM156 60h36v12h-36zM108 72h24v12h-24zM168 72h24v12h-24zM228 0h60v12h-60zM216 12h24v12h-24zM276 12h24v12h-24zM264 24h36v12h-36zM240 36h48v12h-48zM228 48h48v12h-48zM216 60h36v12h-36zM216 72h84v12h-84zM348 0h36v12h-36zM336 12h12v12h-12zM372 12h24v12h-24zM324 24h24v12h-24zM384 24h24v12h-24zM324 36h24v12h-24zM384 36h24v12h-24zM324 48h24v12h-24zM384 48h24v12h-24zM336 60h24v12h-24zM384 60h12v12h-12zM348 72h36v12h-36z"/>
+    <pattern id="grid" x="4" y="4" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#fff" fill-opacity=".045"/></pattern>
+    <radialGradient id="glow"><stop offset="0" stop-color="#a78bfa" stop-opacity=".2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+
+  <!-- screen -->
+  <rect width="400" height="966" rx="18" fill="#050505"/>
+  <ellipse cx="160" cy="58" rx="260" ry="130" fill="url(#glow)"/>
+  <rect width="400" height="966" rx="18" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="399" height="965" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+
+  <!-- wordmark: the 12px lettering scaled to 8px pixels -->
+  <g shape-rendering="crispEdges" transform="translate(20 28) scale(.66667)">
+    <use href="#w" x="6" y="6" fill="#5b21b6"/>
+    <use href="#w" fill="#f2f2f4"/>
+  </g>
+  <text x="20" y="114" class="mu">i make the UI of your favorite cheats hehehe</text>
+
+  <!-- menu window -->
+  <g transform="translate(10 132)">
+    <rect width="380" height="824" rx="14" fill="#0b0b0d" stroke="#fff" stroke-opacity=".1"/>
+    <rect x="1" y="1" width="378" height="120" rx="13" fill="url(#sheen)"/>
+
+    <!-- title rows -->
+    <text x="22" y="38"><tspan class="hi" font-size="20" font-weight="700">kynvyr</tspan><tspan dx="14" class="mu" font-size="16">UI designer</tspan></text>
+    <rect x="258" y="18" width="100" height="28" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".14"/>
+    <text x="308" y="37" text-anchor="middle" font-size="14">Lua / Luau</text>
+    <circle class="ring" cx="27" cy="63" r="5"/>
+    <circle cx="27" cy="63" r="5" fill="#4ade80"/>
+    <text x="40" y="68" class="hi">Commissions open</text>
+
+    <!-- tabs -->
+    <rect x="16" y="86" width="72" height="38" rx="10" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+    <text x="52" y="110" text-anchor="middle" class="hi">About</text>
+    <text x="128" y="110" text-anchor="middle" class="mu">Work</text>
+    <text x="226" y="110" text-anchor="middle" class="mu">Commissions</text>
+    <text x="324" y="110" text-anchor="middle" class="mu">Links</text>
+
+    <!-- card: what gets designed -->
+    <g transform="translate(16 140)">
+      <rect class="card" width="348" height="300" rx="12"/>
+      <text x="24" y="30">Designs</text>
+      <path class="hair" d="M0 48h348"/>
+      <rect class="box" style="--i:0" x="24" y="62" width="20" height="20" rx="6"/><path class="tick" style="--i:0" d="M29.500 72.500l3.500 3.500 6.500-7"/>
+      <text x="58" y="77">Menus</text>
+      <rect class="box" style="--i:1" x="24" y="98" width="20" height="20" rx="6"/><path class="tick" style="--i:1" d="M29.500 108.500l3.500 3.500 6.500-7"/>
+      <text x="58" y="113">HUDs</text>
+      <rect class="box" style="--i:2" x="24" y="134" width="20" height="20" rx="6"/><path class="tick" style="--i:2" d="M29.500 144.500l3.500 3.500 6.500-7"/>
+      <text x="58" y="149">Dashboards</text>
+      <rect class="box" style="--i:3" x="24" y="170" width="20" height="20" rx="6"/><path class="tick" style="--i:3" d="M29.500 180.500l3.500 3.500 6.500-7"/>
+      <text x="58" y="185">In-game overlays</text>
+      <rect class="box" style="--i:4" x="24" y="206" width="20" height="20" rx="6"/><path class="tick" style="--i:4" d="M29.500 216.500l3.500 3.500 6.500-7"/>
+      <text x="58" y="221">Roast my code</text>
+      <rect x="216" y="203" width="108" height="26" rx="9" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".14"/>
+      <text x="270" y="221" text-anchor="middle" font-size="13" class="mu">i'm into that</text>
+      <rect class="sel" x="24" y="250" width="300" height="36" rx="9"/>
+      <text x="38" y="273" font-size="14"><tspan class="mu">Status</tspan><tspan dx="12" class="hi">Gamer, student</tspan></text>
+      <path class="ico" stroke="#8b8b95" d="M298 266l4 4 4-4"/>
+    </g>
+
+    <!-- card: languages -->
+    <g transform="translate(16 456)">
+      <rect class="card" width="348" height="300" rx="12"/>
+      <text x="24" y="30">Languages</text>
+      <path class="hair" d="M0 48h348"/>
+      <text x="24" y="76">Lua</text><text x="324" y="76" text-anchor="end" font-size="14" class="mu">advanced</text>
+      <rect class="track" x="24" y="87" width="300" height="8" rx="4"/><rect class="fill" style="--i:0" x="24" y="87" width="262" height="8" rx="4"/><rect class="knob" style="--i:0;--d:-262px" x="266" y="86" width="40" height="10" rx="5"/>
+      <text x="24" y="122">Luau</text><text x="324" y="122" text-anchor="end" font-size="14" class="mu">advanced</text>
+      <rect class="track" x="24" y="133" width="300" height="8" rx="4"/><rect class="fill" style="--i:1" x="24" y="133" width="262" height="8" rx="4"/><rect class="knob" style="--i:1;--d:-262px" x="266" y="132" width="40" height="10" rx="5"/>
+      <text x="24" y="168">C++</text><text x="324" y="168" text-anchor="end" font-size="14" class="mu">beginner</text>
+      <rect class="track" x="24" y="179" width="300" height="8" rx="4"/><rect class="fill" style="--i:2" x="24" y="179" width="60" height="8" rx="4"/><rect class="knob" style="--i:2;--d:-60px" x="64" y="178" width="40" height="10" rx="5"/>
+      <text x="24" y="214">C</text><text x="324" y="214" text-anchor="end" font-size="14" class="mu">beginner</text>
+      <rect class="track" x="24" y="225" width="300" height="8" rx="4"/><rect class="fill" style="--i:3" x="24" y="225" width="44" height="8" rx="4"/><rect class="knob" style="--i:3;--d:-44px" x="48" y="224" width="40" height="10" rx="5"/>
+      <rect class="sel" x="24" y="250" width="300" height="36" rx="9"/>
+      <text x="38" y="273" font-size="14"><tspan class="mu">Also</tspan><tspan dx="12" class="hi">HTML/CSS, JS, TS, Python</tspan></text>
+      <path class="ico" stroke="#8b8b95" d="M298 266l4 4 4-4"/>
+    </g>
+
+    <!-- status bar -->
+    <text x="22" y="783" font-size="13" class="mu">Figma, Cursor, Claude, OpenCode, Fly.io</text>
+    <text x="22" y="805" font-size="13" class="mu">Discord <tspan class="hi">kynvyr</tspan></text>
+  </g>
+</svg>
